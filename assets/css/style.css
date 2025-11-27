@@ -1,0 +1,65 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 40px 0;
+}
+
+.container .cardBox{
+    width: 28%;
+}
+
+.container .cardBox .cardImg{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container .cardBox .cardImg img{
+    width: 100%;
+}
+
+.container .cardBox .cardText{
+    width: 100%;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.container .cardBox .cardText span{
+    font-family: "Jost";
+    font-size: 16px;
+    font-weight: 400;
+    color: rgb(116, 112, 107);
+}
+
+.container .cardBox .cardText h1{
+    font-family: "Jost";
+    font-size: 22px;
+    font-weight: 500;
+    color: black;
+}
+
+.container .cardBox .cardText p{
+    font-family: "Jost";
+    font-size: 16px;
+    font-weight: 400;
+    color: rgb(116, 112, 107);
+    line-height: 26px;
+}
+
+.container .cardBox .cardText a{
+    color: rgb(41, 38, 33);
+font-size: 16px;
+font-weight: 600;
+font-family: "Jost";
+}
